@@ -1,0 +1,6 @@
+{
+  "name": "Utsav Darshan",
+  "description": "City Festival and Cultural Calendar Platform for discovering, sharing, and managing Indian festivals, fairs, melas, yatras, temple events, and cultural programs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
